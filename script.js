@@ -72,6 +72,10 @@
   var certs = [
     ['bnsp-multimedia', 'Sertifikat Kompetensi Keahlian Multimedia (BNSP)'],
     ['pkl-jki', 'Sertifikat PKL — PT. Jaya Konsultan Indonesia'],
+    ['jurnal-pkm', 'Sertifikat Penulis Artikel — Jurnal PKM (JIPM, 2026)'],
+    ['jurnal-riset', 'Sertifikat Penulis Artikel — Jurnal Mini Riset (JBEM, 2026)'],
+    ['icombec-2026', 'ICoMBEc 2026 — Konferensi Internasional'],
+    ['pkm-internasional', 'PKM Internasional — Universitas Pamulang'],
     ['jobstreet-01', 'Pelatihan Excel Bebas Error'],
     ['jobstreet-11', 'Pelatihan Excel untuk Admin'],
     ['jobstreet-03', 'Jago Excel Kerjaan Lancar: Olah Data AntiEror'],
@@ -136,7 +140,7 @@
   var VEXT = ['mp4', 'webm', 'mov'];
   var groups = {
     ai: { type: 'i', n: 6, base: 'ai-', label: 'Foto AI ', t: ['Edit foto AI: tampilan pemutar musik', 'Edit foto AI: langit merah dramatis', 'Ilustrasi pixel art 1', 'Ilustrasi pixel art 2'] },
-    design: { type: 'i', n: 8, base: 'design-', label: 'Desain ', t: ['Desain: poster dokumentasi PKM', 'Desain: poster PKM SMK Mutiara Insani', 'Desain: poster PKM versi pastel'] }
+    design: { type: 'i', n: 8, base: 'design-', label: 'Desain ', t: ['Desain: poster dokumentasi PKM', 'Desain: poster PKM SMK Mutiara Insani', 'Desain: poster PKM versi pastel', 'Edit Foto 1', 'Edit Foto 2'] }
   };
   var found = 0;
   function reveal(g) {
